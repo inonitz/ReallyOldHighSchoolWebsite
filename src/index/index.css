@@ -1,0 +1,103 @@
+﻿
+
+body {
+    direction: ltr;
+    margin: 0px;
+    padding: 0px;
+}
+
+.page {
+    color: black;
+    font-family:monospace;
+    text-anchor:start;
+    text-align:left;
+}
+
+.page .top-header {
+    margin-bottom: 40px;
+    background-image: linear-gradient(lightslategray, lightgrey);
+}
+
+
+.top-header .welcome-header {
+    padding-left: 40px;
+    display: flex;
+
+}
+
+.welcome-header .display-time {
+    margin-left:auto;
+    order: 2;
+}
+
+
+.top-header .nav {
+    text-align: start;
+}   
+.nav ul {
+    list-style-type: none;
+    margin: 0px;
+}
+
+.nav li {
+    display: inline-block;
+    margin-top: 0px;
+    margin-left: 60px;
+}
+.nav .loginBox {
+    float: right;
+    font-size:15px;
+    margin-left:auto;
+}
+
+.nav a {
+    margin-top: 50px;
+    text-decoration: none;
+    text-transform: none;
+    color: black;
+    font-size: 30px;
+}
+
+
+.content {
+    /* float: left; */
+    background-color:whitesmoke;
+    margin-left: 300px;
+    text-align: left;
+    align-items: flex-start;
+    display: inline-flex;
+}
+
+.content.paragraph-about {
+    margin-bottom: 30px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.content .sidebar {
+    margin-left:100px;
+}
+
+.content.sidebar .ul {
+    list-style-type: none;
+    margin: 0px;
+}
+
+
+.display-time .ViewDate {
+    font-size:20px;
+    float: inherit;
+}
+.display-time .ViewTime {
+    font-size:20px;
+    float: inherit;
+}
+
+
+.contact {
+    font-size:15px;
+    margin-top:50px;
+    margin-left:300px;
+    width:300px;
+    text-align:center;
+}

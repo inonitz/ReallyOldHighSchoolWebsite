@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="about.css">
+    <title>About</title>
+</head>
+
+<body>
+    <p>
+        This Page will be about me (probably)
+    </p>
+    <div class="its2am_im_so_tired_help">
+        <form>
+            <input type="checkbox" id="homo1" name="homo1" value="Gay1">
+            <label for="homo1"> Mark this if you're gay</label><br>
+            <input type="checkbox" id="homo2" name="homo2" value="Gay2">
+            <label for="homo2"> Mark this if you're gay</label><br>
+            <input type="checkbox" id="homo3" name="homo3" value="Gay3">
+            <label for="homo3"> Mark this if you're gay</label>
+        </form>
+    </div>
+
+    <!--  javascript with forms (using a button)          -->
+    <div class="wrapper">
+        <form>
+            <input type="button" value="Press For World Domination" onclick="do_some_shit()" style="color:red; border:none;">
+        </form>
+    </div>
+
+
+
+
+
+
+
+    <script type="text/javascript">
+        function form_js(string) {
+            alert(string);
+        }
+
+
+        function do_some_shit() {
+            window.status = "your mom";
+            window.alert("boo I jump on your screen!");
+
+            var a = window.prompt("guess number from 0->10");
+            while (a < 7) {
+                document.writeln("Wrong! youre do die now\n");
+                a = window.prompt("Try again!");
+            }
+            document.writeln("did you guess my number??? ....\n");
+            var b = window.prompt("whats your favourite color?");
+            switch (b) {
+                case "red":
+                    document.write("cool? I guess\n");
+                    break;
+                case "blue":
+                    document.write("You're generic\n");
+                    break;
+                case "green":
+                    document.write("\n");
+                    break;
+                case "purple":
+                    document.write("cool man\n");
+                    break;
+                default:
+                    document.write("your color not cool >:(\n");
+                    break;
+            }
+            document.write("<p style='font-weight: bold'> PRINTING COOL PYRAMID OMG PYRAMID! <br>");
+            var sleft     = "/////////////////////////",
+                sright    = "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
+                dots      = "*", 
+                spacesLen = sleft.length;
+
+            for (var i = 0; i < 12; ++i) {
+                document.write(sleft + dots + sright + "<br>");
+                dots      += "**";
+                spacesLen -= 2;
+                sleft  = sleft.substring(0, spacesLen);
+                sright = sright.substring(0, spacesLen);
+
+            }
+            document.writeln("</p>");
+            document.writeln("\
+                <div class='wrapper'> \
+                    <form> \
+                        <input type='button' value='Click for cool trump!' onclick='trump()' style='color:orange; border:none; font-size:15px; font-weight: bold; width:250px; height:100px'> \
+                    </form> \
+                </div>"
+            );
+        }
+
+        function trump() {
+            document.writeln("<img name='trump man' src='../../../assets/trump.jpg'/>");
+        }
+    </script>
+
+</body>
+</html>
